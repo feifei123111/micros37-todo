@@ -23,6 +23,9 @@ LINE = (
 )
 
 
+assert len(LINE) <= 200, "one-line gate is 200 characters"
+
+
 def run() -> None:
     target = Path("/output/entry.txt")
     target.parent.mkdir(parents=True, exist_ok=True)
